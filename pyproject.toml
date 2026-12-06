@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maildrop-cx-easy-wrapper"
+version = "0.2.0"
+description = "maildrop.cx の非公式クライアント（CLI・同期・非同期）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "adhad" }]
+keywords = ["maildrop", "temporary-email", "otp", "cli", "asyncio"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Communications :: Email",
+]
+
+[project.scripts]
+maildrop = "maildrop_cx_easy_wrapper.cli:main"
+
+[tool.setuptools]
+packages = ["maildrop_cx_easy_wrapper"]
