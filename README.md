@@ -35,7 +35,7 @@ async def main():
 asyncio.run(main())
 ```
 
-同期版は `MailDropWeb`、メソッドは同じ名前です。`watch()` は新着を古い順に返す非同期ジェネレーターです。
+同期版は `MailDropWeb`で、メソッドは同じ名前です。`watch()` は新着を古い順に返す非同期ジェネレーターです。
 
 ## 仕組み
 
@@ -59,9 +59,9 @@ python -m unittest discover -s tests
 
 - 非公開 API なので予告なく変わることがあります。
 - リクエストは 1 秒以上、確認は 5 秒以上空けます。非同期版も 1 本ずつ順番に送ります。
-- `BlockedError` は Bot 対策などで JSON が返らなかったときです。回避せず、公式の API キー方式を検討してください。
+- `BlockedError` は Bot 対策などで JSON が返らなかったときにでてくるやつです。
 - 利用規約を守り、学習目的で使ってください。
 
 ## ライセンス
 
-MIT License © adhad。改変・再配布は自由です。
+MIT License
