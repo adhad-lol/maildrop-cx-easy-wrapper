@@ -19,7 +19,7 @@ classifiers = [
 ]
 
 [project.scripts]
-maildrop = "maildrop_cx_easy_wrapper.cli:main"
+maildrop = "wrapper.cli:main"
 
 [tool.setuptools]
 packages = ["wrapper"]
