@@ -18,8 +18,8 @@ classifiers = [
     "Topic :: Communications :: Email",
 ]
 
-[project.scripts]
-maildrop = "wrapper.cli:main"
-
 [tool.setuptools]
-packages = ["wrapper"]
+packages = ["maildrop_cx_easy_wrapper"]
+
+[tool.setuptools.package-dir]
+maildrop_cx_easy_wrapper = "wrapper"
