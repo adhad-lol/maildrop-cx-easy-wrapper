@@ -22,4 +22,4 @@ classifiers = [
 maildrop = "maildrop_cx_easy_wrapper.cli:main"
 
 [tool.setuptools]
-packages = ["maildrop_cx_easy_wrapper"]
+packages = ["wrapper"]
